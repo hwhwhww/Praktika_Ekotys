@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ЕКО ТИС — Садовий центр | Тисмениця</title>
+  <meta name="description"
+    content="Садовий центр «ЕКО ТИС»: соснова кора, декоративний камінь, торф, рулонний газон, ландшафтний дизайн та системи автополиву в Тисмениці та Івано-Франківській області.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=Unbounded:wght@500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <a href="#top" class="logo">ЕКО ТИС<small>Садовий центр</small></a>
+
+      <button class="burger" id="burger" aria-label="Відкрити меню" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" id="nav">
+        <a href="#catalog">Каталог</a>
+        <a href="#services">Послуги</a>
+        <a href="#about">Про нас</a>
+        <a href="#contacts">Контакти</a>
+        <a href="tel:+380991555772" class="nav__phone">+380 99 155 57 72</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <h1>Природа в деталях вашого саду</h1>
+          <p>Соснова кора та декоративний камінь, торф і рулонний газон. Також проєктуємо ландшафт і монтуємо системи
+            автополиву.</p>
+          <div class="hero__actions">
+            <a href="#catalog" class="btn btn--primary">Переглянути каталог</a>
+            <a href="#contacts" class="btn btn--ghost">Замовити консультацію</a>
+          </div>
+          <p class="hero__hours">Пн–Сб 09:00–18:00, неділя — вихідний</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CATALOG -->
+    <section class="section" id="catalog">
+      <div class="container">
+        <h2>Популярні категорії</h2>
+        <p class="lead">Усе для саду, городу та ландшафтних робіт: від мульчуючої кори до рулонного газону.</p>
+
+        <div class="grid grid--4">
+          <a class="cat cat--bark" href="https://ecotysif.com/kora-sosnova.html" target="_blank" rel="noopener">
+            <h3>Кора соснова</h3>
+            <img src="image/kora-sosnova.jpg" alt="Кора соснова" loading="lazy">
+            <p>Мульча для клумб, доріжок і грядок. Тримає вологу та пригнічує бур’яни.</p>
+          </a>
+          <a class="cat cat--stone" href="https://ecotysif.com/dekor-kaminnya.html" target="_blank" rel="noopener">
+            <h3>Декоративне каміння</h3>
+            <img src="image/dekor-kaminnya.jpg" alt="Декоративне каміння" loading="lazy">
+            <p>Камінь для альпійських гірок, водойм і садових доріжок.</p>
+          </a>
+          <a class="cat cat--peat" href="https://ecotysif.com/torf.html" target="_blank" rel="noopener">
+            <h3>Торф</h3>
+            <img src="image/torf.jpg" alt="Торф" loading="lazy">
+            <p>Покращує структуру ґрунту для газону, квітів і розсади.</p>
+          </a>
+          <a class="cat cat--lawn" href="https://ecotysif.com/rulonnyi-gazon.html" target="_blank" rel="noopener">
+            <h3>Рулонний газон</h3>
+            <img src="image/rulonnyi-gazon.jpg" alt="Рулонний газон" loading="lazy">
+            <p>Готове зелене покриття на ділянці вже за один день.</p>
+          </a>
+        </div>
+
+        <p class="more"><a href="https://ecotysif.com/catalog.html" target="_blank" rel="noopener">Увесь каталог: 9
+            категорій</a></p>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section section--dark services" id="services">
+      <div class="deco deco--bark" aria-hidden="true">
+        <span class="bark k1"></span><span class="bark k2"></span><span class="bark k3"></span>
+        <span class="bark k4"></span><span class="bark k5"></span><span class="bark k6"></span>
+      </div>
+      <div class="deco deco--stone" aria-hidden="true">
+        <span class="stone r1"></span><span class="stone r2"></span><span class="stone r3"></span>
+        <span class="stone r4"></span><span class="stone r5"></span>
+      </div>
+      <div class="container">
+        <h2>Наші послуги</h2>
+        <p class="lead">Від проєкту до готової ділянки. Робимо все самі, тому відповідаємо за результат.</p>
+
+        <div class="grid grid--2">
+          <article class="service" id="landscape">
+            <h3>Ландшафтний дизайн</h3>
+            <p>Проєктування, озеленення, укладання газону та висаджування рослин.</p>
+            <ul>
+              <li>Проєкт ділянки з підбором рослин</li>
+              <li>Підготовка ґрунту та укладання газону</li>
+              <li>Висаджування дерев, кущів і квітів</li>
+            </ul>
+          </article>
+          <article class="service" id="irrigation">
+            <h3>Системи автополиву</h3>
+            <p>Проєктування, продаж обладнання, професійний монтаж і консервація на зиму.</p>
+            <ul>
+              <li>Розрахунок системи під вашу ділянку</li>
+              <li>Монтаж «під ключ»</li>
+              <li>Консервація системи на зиму</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="shared">
+
+      <!-- ABOUT -->
+      <section class="section" id="about">
+        <div class="container">
+          <h2>Чому обирають нас</h2>
+          <div class="grid grid--4 why">
+            <div>
+              <h3>Якість товару</h3>
+              <p>Перевірені постачальники та власний контроль якості.</p>
+            </div>
+            <div>
+              <h3>Досвід</h3>
+              <p>Багаторічна робота в ландшафтних роботах та озелененні.</p>
+            </div>
+            <div>
+              <h3>Гарантія</h3>
+              <p>Гарантуємо приживлюваність рослин і якість виконаних робіт.</p>
+            </div>
+            <div>
+              <h3>Доставка</h3>
+              <p>Привозимо матеріали та рослини по Івано-Франківській області.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACTS -->
+      <section class="section" id="contacts">
+        <div class="container contacts">
+          <div>
+            <h2>Потрібна консультація фахівця?</h2>
+            <p class="lead">Розкажіть про свою ділянку, і ми підберемо рішення та розрахуємо вартість.</p>
+
+            <dl class="info">
+              <dt>Адреса</dt>
+              <dd>вул. Кості Левицького, 95, м. Тисмениця, Івано-Франківська обл., 77400</dd>
+              <dt>Телефон</dt>
+              <dd><a href="tel:+380991555772">+380 99 155 57 72</a></dd>
+              <dt>Email</dt>
+              <dd><a href="mailto:ecotus2019@gmail.com">ecotus2019@gmail.com</a></dd>
+              <dt>Графік роботи</dt>
+              <dd>Пн–Сб 09:00–18:00, неділя — вихідний</dd>
+              <dt>Месенджери</dt>
+              <dd>
+                <a href="viber://chat?number=%2B380991555772">Viber</a>,
+                <a href="https://t.me/+380991555772" target="_blank" rel="noopener">Telegram</a>
+              </dd>
+            </dl>
+          </div>
+
+          <form class="form" id="form" novalidate>
+            <label>Ваше ім’я
+              <input type="text" name="name" autocomplete="name" required>
+            </label>
+            <label>Телефон
+              <input type="tel" name="phone" autocomplete="tel" placeholder="+380" required>
+            </label>
+            <label>Що вас цікавить
+              <textarea name="message" rows="4"
+                placeholder="Наприклад: кора для клумби 20 м², автополив для ділянки 8 соток"></textarea>
+            </label>
+            <button type="submit" class="btn btn--primary">Надіслати запит</button>
+            <p class="form__status" id="status" role="status"></p>
+          </form>
+        </div>
+      </section>
+
+    </div>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <strong>ЕКО ТИС</strong>
+        <p>Садовий центр повного циклу. Працюємо в Тисмениці, Івано-Франківську та області.</p>
+      </div>
+      <p>© 2026 Садовий центр «ЕКО ТИС». Усі права захищено.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
