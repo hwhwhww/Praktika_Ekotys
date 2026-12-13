@@ -1,4 +1,4 @@
-// Мобільне меню
+
 const burger = document.getElementById('burger');
 const nav = document.getElementById('nav');
 
@@ -26,15 +26,15 @@ nav.querySelectorAll('a').forEach(link =>
   })
 );
 
-// Форма: перевірка полів, відправка на сервер (запис у SQL-базу) і вікно успіху
+
 const form = document.getElementById('form');
 const status = document.getElementById('status');
 const submitBtn = form.querySelector('button[type="submit"]');
 
-// Адреса скрипта, який записує заявку в базу
+
 const API_URL = 'submit.php';
 
-// Вікно успіху
+
 const modal = document.getElementById('modal');
 const modalName = document.getElementById('modal-name');
 const modalId = document.getElementById('modal-id');
