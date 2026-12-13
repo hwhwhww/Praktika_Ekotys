@@ -1,5 +1,5 @@
 <?php
-// Адмін-панель заявок. Пароль змініть нижче.
+
 const ADMIN_PASSWORD = 'admin123';
 
 session_start();
@@ -41,7 +41,7 @@ if (isset($_POST['password'])) {
 
 $isAdmin = !empty($_SESSION['admin']);
 
-// ---------- Дії (зміна статусу, видалення) ----------
+// ---------- Дії ----------
 if ($isAdmin && $_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['action'])) {
     $flash = ['type' => 'err', 'text' => 'Не вдалося виконати дію.'];
 
@@ -68,7 +68,7 @@ if ($isAdmin && isset($_GET['export'])) {
     header('Content-Type: text/csv; charset=utf-8');
     header('Content-Disposition: attachment; filename="zayavky-' . date('Y-m-d') . '.csv"');
     $out = fopen('php://output', 'w');
-    fwrite($out, "\xEF\xBB\xBF"); // BOM, щоб Excel правильно показав кирилицю
+    fwrite($out, "\xEF\xBB\xBF"); 
     fputcsv($out, ['№', 'Дата', 'Ім’я', 'Телефон', 'Повідомлення', 'Статус'], ';');
     foreach ($rows as $r) {
         fputcsv($out, [$r['id'], $r['created_at'], $r['name'], $r['phone'], $r['message'], STATUSES[$r['status']] ?? $r['status']], ';');
@@ -211,7 +211,7 @@ if ($isAdmin) {
     .login__box .btn { width: 100%; justify-content: center; }
     .login__err { color: var(--danger); margin: 12px 0 0; min-height: 1.4em; }
 
-    /* Мобільна версія: рядки стають картками */
+    /* Мобільна версія */
     @media (max-width: 860px) {
       thead { display: none; }
       table, tbody, tr, td { display: block; width: 100%; }
