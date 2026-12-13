@@ -1,5 +1,4 @@
--- Схема бази даних для MySQL (OpenServer / phpMyAdmin).
--- Її можна імпортувати вручну, але сервер також створює базу й таблицю сам при запуску.
+
 
 CREATE DATABASE IF NOT EXISTS ecotys
   CHARACTER SET utf8mb4
