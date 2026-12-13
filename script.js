@@ -94,7 +94,7 @@ form.addEventListener('submit', async (e) => {
       status.textContent = data.error || 'Не вдалося надіслати. Зателефонуйте нам.';
     }
   } catch (err) {
-    status.textContent = 'Не вдалося зв’язатися із сервером. Відкрийте сайт через OpenServer (запущений Apache і MySQL) або зателефонуйте: +380 99 155 57 72.';
+    status.textContent = 'Не вдалося зв’язатися із сервером. Зателефонуйте: +380 99 155 57 72.';
   } finally {
     submitBtn.disabled = false;
   }
